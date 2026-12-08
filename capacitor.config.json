@@ -1,0 +1,7 @@
+{
+  "appId": "com.stylehome.curtains",
+  "appName": "STYLE HOME",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": { "androidScheme": "https" }
+}
