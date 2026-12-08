@@ -46,9 +46,6 @@ jobs:
             convert "$LOGO" -resize 144x144 android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png
             convert "$LOGO" -resize 192x192 android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
             convert "$LOGO" -resize 192x192 android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png
-          else
-            echo "Logo not found!"
-            exit 1
           fi
       - name: Grant execute permission for gradlew
         run: chmod +x android/gradlew
